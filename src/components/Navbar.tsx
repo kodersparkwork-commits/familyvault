@@ -52,15 +52,15 @@ const Navbar = () => {
 
   const authLinks = isAuthenticated
     ? [
-        { to: "/dashboard", label: "Dashboard" },
-        { to: "/gallery", label: "Gallery" },
-        { to: "/upload", label: "Upload" },
-        { to: "/profile", label: "Profile" },
-      ]
+      { to: "/dashboard", label: "Dashboard" },
+      { to: "/gallery", label: "Gallery" },
+      { to: "/upload", label: "Upload" },
+      { to: "/profile", label: "Profile" },
+    ]
     : [
-        { to: "/login", label: "Login" },
-        { to: "/register", label: "Register" },
-      ];
+      { to: "/login", label: "Login" },
+      { to: "/register", label: "Register" },
+    ];
 
   return (
     <nav className="sticky top-0 z-50 w-full border-b bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
@@ -72,7 +72,7 @@ const Navbar = () => {
               <Camera className="h-5 w-5 text-primary-foreground" />
             </div>
             <span className="bg-gradient-to-r from-primary to-primary/60 bg-clip-text text-transparent">
-              FamilyVault
+              Family Tree
             </span>
           </Link>
 
@@ -83,18 +83,17 @@ const Navbar = () => {
                 <Link
                   key={link.to}
                   to={link.to}
-                  className={`text-sm font-medium transition-colors hover:text-primary ${
-                    location.pathname === link.to
+                  className={`text-sm font-medium transition-colors hover:text-primary ${location.pathname === link.to
                       ? "text-primary"
                       : "text-muted-foreground"
-                  }`}
+                    }`}
                 >
                   {link.label}
                 </Link>
               ))}
             </div>
 
-           
+
 
             <div className="flex items-center gap-2">
               {!isAuthenticated && authLinks.map((link) => (
@@ -147,11 +146,10 @@ const Navbar = () => {
                     key={link.to}
                     to={link.to}
                     onClick={() => setMobileMenuOpen(false)}
-                    className={`text-lg font-medium transition-colors hover:text-primary ${
-                      location.pathname === link.to
+                    className={`text-lg font-medium transition-colors hover:text-primary ${location.pathname === link.to
                         ? "text-primary"
                         : "text-muted-foreground"
-                    }`}
+                      }`}
                   >
                     {link.label}
                   </Link>

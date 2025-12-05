@@ -27,7 +27,7 @@ const About = () => {
               </div>
             </div>
             <h1 className="mb-6 text-4xl font-bold tracking-tight md:text-5xl">
-              About FamilyVault
+              About Family Tree
             </h1>
             <p className="text-lg text-muted-foreground md:text-xl">
               We believe that family memories are priceless treasures that should be preserved
@@ -50,7 +50,7 @@ const About = () => {
               </CardHeader>
               <CardContent className="space-y-4 text-muted-foreground">
                 <p className="text-lg">
-                  FamilyVault was born from a simple idea: every family deserves a safe, secure,
+                  Family Tree was born from a simple idea: every family deserves a safe, secure,
                   and organized way to preserve their precious memories. We understand that photos
                   capture moments that can never be recreated, and losing them would be devastating.
                 </p>
@@ -62,7 +62,7 @@ const About = () => {
                 </p>
                 <p>
                   Whether it's a wedding, birthday, anniversary, festival, or any special occasion,
-                  FamilyVault helps you keep these moments organized and accessible for years to come.
+                  Family Tree helps you keep these moments organized and accessible for years to come.
                 </p>
               </CardContent>
             </Card>
@@ -73,7 +73,7 @@ const About = () => {
       {/* Features Section */}
       <section className="py-20 bg-muted/50">
         <div className="container mx-auto px-4">
-          <h2 className="mb-12 text-center text-3xl font-bold">Why Choose FamilyVault?</h2>
+          <h2 className="mb-12 text-center text-3xl font-bold">Why Choose Family Tree?</h2>
           <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
             <Card className="transition-all hover:shadow-lg hover:scale-105">
               <CardHeader>
@@ -160,12 +160,12 @@ const About = () => {
               </CardHeader>
               <CardContent className="space-y-4 text-muted-foreground">
                 <p>
-                  FamilyVault started when our founder lost years of family photos due to a hard drive
+                  Family Tree started when our founder lost years of family photos due to a hard drive
                   failure. Realizing how devastating it was to lose irreplaceable memories, we set out
                   to create a solution that would prevent this from happening to other families.
                 </p>
                 <p>
-                  Today, FamilyVault serves thousands of families, helping them preserve and organize
+                  Today, Family Tree serves thousands of families, helping them preserve and organize
                   their most precious moments. We're committed to continuously improving our platform
                   and adding features that make it easier for families to create and maintain their
                   digital memory vaults.
@@ -184,9 +184,9 @@ const About = () => {
       {!isAuthenticated && (
         <section className="border-t bg-gradient-to-br from-primary/10 via-background to-secondary/10 py-16">
           <div className="container mx-auto px-4 text-center">
-            <h2 className="mb-4 text-3xl font-bold">Ready to Start Your Family Vault?</h2>
+            <h2 className="mb-4 text-3xl font-bold">Ready to Start Your Family Tree?</h2>
             <p className="mb-8 text-muted-foreground">
-              Join thousands of families preserving their memories with FamilyVault
+              Join thousands of families preserving their memories with Family Tree
             </p>
             <div className="flex flex-col gap-4 sm:flex-row sm:justify-center">
               <Button asChild size="lg">

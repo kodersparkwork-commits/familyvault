@@ -27,7 +27,7 @@ const Landing = () => {
               </div>
             </div>
             <h1 className="mb-6 text-4xl font-bold tracking-tight md:text-6xl animate-in fade-in slide-in-from-bottom-4 duration-1000 delay-200">
-              Your Family's Photo Vault
+              Your Family Tree
             </h1>
             <p className="mb-8 text-lg text-muted-foreground md:text-xl animate-in fade-in slide-in-from-bottom-4 duration-1000 delay-300">
               Store, organize, and share your precious family memories securely. One account for the entire family.
@@ -57,7 +57,7 @@ const Landing = () => {
       <section className="py-20">
         <div className="container mx-auto px-4">
           <div className="mb-12 text-center">
-            <h2 className="mb-4 text-3xl font-bold">Why Choose FamilyVault?</h2>
+            <h2 className="mb-4 text-3xl font-bold">Why Choose Family Tree?</h2>
             <p className="text-muted-foreground">Everything you need to preserve your family memories</p>
           </div>
           <div className="grid gap-8 md:grid-cols-3">
@@ -98,10 +98,10 @@ const Landing = () => {
           <div className="container mx-auto px-4 text-center">
             <h2 className="mb-4 text-3xl font-bold">Ready to Get Started?</h2>
             <p className="mb-8 text-muted-foreground">
-              Create your family vault today and keep your memories safe forever
+              Create your family tree today and keep your memories safe forever
             </p>
             <Button asChild size="lg" className="shadow-lg hover:shadow-xl transition-shadow">
-              <Link to="/register">Create Your Vault</Link>
+              <Link to="/register">Create Your Family Tree</Link>
             </Button>
           </div>
         </section>

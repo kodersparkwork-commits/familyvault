@@ -13,7 +13,7 @@ const Footer = () => {
                 <Camera className="h-5 w-5 text-primary-foreground" />
               </div>
               <span className="bg-gradient-to-r from-primary to-primary/60 bg-clip-text text-transparent">
-                FamilyVault
+                Family Tree
               </span>
             </Link>
             <p className="text-sm text-muted-foreground">
@@ -104,7 +104,7 @@ const Footer = () => {
                   href="mailto:support@familyvault.com"
                   className="hover:text-primary transition-colors"
                 >
-                  support@familyvault.com
+                  support@familytree.com
                 </a>
               </li>
               <li className="flex items-center gap-2">
@@ -125,7 +125,7 @@ const Footer = () => {
         </div>
 
         <div className="mt-8 border-t pt-8 text-center text-sm text-muted-foreground">
-          <p>&copy; {new Date().getFullYear()} FamilyVault. All rights reserved.</p>
+          <p>&copy; {new Date().getFullYear()} Family Tree. All rights reserved.</p>
         </div>
       </div>
     </footer>
