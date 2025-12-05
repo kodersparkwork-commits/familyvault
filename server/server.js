@@ -12,10 +12,8 @@ import storageRoutes from './routes/storage.js';
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 
-// Load .env file from server directory
 dotenv.config({ path: path.join(__dirname, '.env') });
 
-// Validate required environment variables
 if (!process.env.JWT_SECRET) {
   console.error('❌ ERROR: JWT_SECRET is not set in .env file');
   console.error('Please create a .env file in the server directory with JWT_SECRET');
@@ -25,10 +23,9 @@ if (!process.env.JWT_SECRET) {
 const app = express();
 const PORT = process.env.PORT || 5000;
 
-// Middleware
 const allowedOrigins = [
   "http://localhost:3000",
-  "https://familyvault-sooty.vercel.app"
+  "https://www.famileetree.in"
 ];
 
 app.use(
